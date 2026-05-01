@@ -1,0 +1,30 @@
+2026-05-01 11:56:56,695 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 11:56:56,695 - trading_bot - INFO - Attempting to place MARKET BUY order for 0.01 BTCUSDT at price None
+2026-05-01 11:56:56,987 - trading_bot - ERROR - Binance API Exception occurred: Status: 400, Message: Signature for this request is not valid.
+2026-05-01 11:58:47,145 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 11:58:47,146 - trading_bot - INFO - Attempting to place MARKET BUY order for 0.01 BTCUSDT at price None
+2026-05-01 11:58:47,951 - trading_bot - ERROR - Binance API Exception occurred: Status: 400, Message: Signature for this request is not valid.
+2026-05-01 12:02:17,990 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:02:17,991 - trading_bot - INFO - Attempting to place MARKET BUY order for 0.01 BTCUSDT at price None
+2026-05-01 12:02:18,230 - trading_bot - INFO - Order placed successfully. Response: {'orderId': 13095549911, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Y1qdRhTvYnWDdRtNuoY9nf', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777617138795}
+2026-05-01 12:02:32,405 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:02:32,405 - trading_bot - INFO - Attempting to place LIMIT SELL order for 0.01 BTCUSDT at price 100000.0
+2026-05-01 12:02:32,936 - trading_bot - INFO - Order placed successfully. Response: {'orderId': 13095550731, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'D31QzJNwSOmHifkh4DjvP1', 'price': '100000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777617153503}
+2026-05-01 12:11:56,873 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:11:58,429 - trading_bot - INFO - Attempting to place MARKET BUY order for 10000.0 BTCUSDT at price None
+2026-05-01 12:11:58,966 - trading_bot - ERROR - Binance API Exception occurred: Status: 400, Message: Quantity greater than max quantity.
+2026-05-01 12:12:05,838 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:12:05,838 - trading_bot - INFO - Attempting to place MARKET BUY order for 1.0 BTCUSDT at price None
+2026-05-01 12:12:06,382 - trading_bot - INFO - Order placed successfully. Response: {'orderId': 13095576470, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '6djStxUP2KxYQuepwe5qMY', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '1.0000', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777617726952}
+2026-05-01 12:12:14,313 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:12:14,313 - trading_bot - INFO - Attempting to place MARKET SELL order for 1.0 BTCUSDT at price None
+2026-05-01 12:12:14,545 - trading_bot - INFO - Order placed successfully. Response: {'orderId': 13095576937, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'CvGN7N74QF08nPKFRlOteg', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '1.0000', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777617735116}
+2026-05-01 12:18:16,219 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:18:16,549 - trading_bot - INFO - Attempting to place MARKET SELL order for 10.0 BTCUSDT at price None
+2026-05-01 12:18:17,062 - trading_bot - ERROR - Binance API Exception occurred: Status: 400, Message: Margin is insufficient.
+2026-05-01 12:18:22,303 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:18:22,303 - trading_bot - INFO - Attempting to place MARKET BUY order for 10.0 BTCUSDT at price None
+2026-05-01 12:18:22,611 - trading_bot - ERROR - Binance API Exception occurred: Status: 400, Message: Margin is insufficient.
+2026-05-01 12:18:28,356 - trading_bot - INFO - Binance client initialized successfully for testnet.
+2026-05-01 12:18:28,356 - trading_bot - INFO - Attempting to place MARKET BUY order for 5.0 BTCUSDT at price None
+2026-05-01 12:18:28,878 - trading_bot - ERROR - Binance API Exception occurred: Status: 400, Message: Margin is insufficient.

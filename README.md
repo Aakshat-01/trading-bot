@@ -55,6 +55,10 @@ Place a Stop Market Buy order for 0.01 BTC with a trigger price of $105,000:
 python cli.py --symbol BTCUSDT --side BUY --type STOP_MARKET --quantity 0.01 --price 105000
 ```
 
+### Display the UI 
+streamlit run app.py
+
+
 ## Assumptions
 - The user has created an account on the Binance Futures Testnet and funded it with testnet USDT.
 - Time in force for LIMIT orders is set to `GTC` (Good Till Canceled) by default in `orders.py`.
